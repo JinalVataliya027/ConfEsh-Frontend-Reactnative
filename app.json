@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "ConfEsh",
+    "slug": "ConfEsh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": ".../assets/images/icon.png",
+    "scheme": "confesh",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": ".../assets/images/android-icon-foreground.png",
+        "backgroundColor": "#E6F4FE"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.ConfEsh"
+    },
+    "web": {
+      "output": "static",
+      "favicon": ".../assets/images/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "30f06f36-8656-49c7-bd01-c8fbba235055"
+      }
+    },
+    "owner": "nidhi2812"
+  }
+}
